@@ -1,0 +1,12 @@
+# MATLAB autosave & compiled files
+*.asv
+*.m~
+*.autosave
+*.mex*
+*.slxc
+slprj/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
