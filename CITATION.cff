@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or model in your research, please cite it as below."
+title: "Typhoon-Resilient Distribution Grid Restoration via Rolling-Horizon MPC"
+type: software
+authors:
+  - name: "dgh19981102-max"
+repository-code: "https://github.com/dgh19981102-max/typhoon-resilience-mpc"
+url: "https://dgh19981102-max.github.io/typhoon-resilience-mpc/"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-08"
+keywords:
+  - power-systems
+  - distribution-grid
+  - grid-resilience
+  - model-predictive-control
+  - mobile-energy-storage
+  - typhoon-restoration
+  - matlab
